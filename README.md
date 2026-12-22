@@ -2,7 +2,7 @@
 
 **Sound is the wire.**
 
-Send text, photos and voice notes between two nearby phones — using only sound. No Wi-Fi, no cables, no
+Senddd text, photos and voice notes between two nearby phones — using only sound. No Wi-Fi, no cables, no
 accounts, no server. Just speakers, microphones, and a room code that only you and the other phone know.
 
 ![Humgram on two phones](docs/screenshots/chat-photo-voice.png)
